@@ -1,11 +1,11 @@
 <div align="center">
 
 <!-- Waving Gradient Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1120,50:0F294A,100:00D2FF&height=210&section=header&text=Vinod%20Bankey&fontSize=56&fontColor=FFFFFF&fontAlignY=38&desc=DevOps%20Lead%20%7C%20Senior%20DevSecOps%20Engineer%20%26%20Cloud%20Solutions%20Architect&descSize=18&descAlignY=62&fontFamily=Outfit&animation=twinkling" width="100%" alt="Vinod Bankey Header Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1120,50:0F294A,100:00D2FF&height=210&section=header&text=Vinod%20Bankey&fontSize=56&fontColor=FFFFFF&fontAlignY=38&desc=DevOps%20Lead%20%7C%20Senior%20DevSecOps%20Engineer%20%E2%80%A2%20Cloud%20Solutions%20Architect&descSize=18&descAlignY=62&fontFamily=Outfit&animation=twinkling" width="100%" alt="Vinod Bankey Header Banner" />
 
 <!-- Dual Animated Typing SVGs -->
 <a href="https://github.com/vinodbankey2015">
-  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=24&duration=3200&pause=900&color=00D2FF&center=true&vCenter=true&width=820&lines=DevOps+Lead+%7C+Senior+DevSecOps+Engineer;Enterprise+Cloud+Solutions+Architect+(Azure+%26+Hybrid);Kubernetes+(AKS)+%E2%80%A2+Zero+Trust+Security+%E2%80%A2+Platform+Engineering" alt="Typing Role Title" />
+  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=24&duration=3200&pause=900&color=00D2FF&center=true&vCenter=true&width=820&lines=DevOps+Lead+%7C+Senior+DevSecOps+Engineer;Enterprise+Cloud+Solutions+Architect+(Azure+%2B+Hybrid);Kubernetes+(AKS)+%E2%80%A2+Zero+Trust+Security+%E2%80%A2+Platform+Engineering" alt="Typing Role Title" />
 </a>
 <br/>
 <a href="https://github.com/vinodbankey2015">
@@ -288,12 +288,6 @@ sequenceDiagram
 
 <div align="center">
 
-<a href="https://github.com/ryo-ma/github-profile-trophy">
-  <img src="https://github-profile-trophy.vercel.app/?username=vinodbankey2015&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub Trophies" />
-</a>
-
-<br/><br/>
-
 <img src="https://github-readme-stats.vercel.app/api?username=vinodbankey2015&show_icons=true&theme=tokyonight&bg_color=0A1120&border_color=1E293B&title_color=00D2FF&icon_color=A78BFA&text_color=E2E8F0&hide_border=false" height="165" alt="GitHub Stats" />
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=vinodbankey2015&theme=tokyonight&background=0A1120&border=1E293B&ring=00D2FF&fire=A78BFA&currStreakLabel=00D2FF" height="165" alt="GitHub Streak" />
 
@@ -308,4 +302,4 @@ sequenceDiagram
 </div>
 
 <!-- Waving Footer Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1120,50:0F294A,100:00D2FF&height=120&section=footer&text=Architecting%20Secure%2C%20Resilient%20%26%20Cost-Governed%20Cloud%20Platforms&fontSize=18&fontColor=FFFFFF&fontAlignY=68&fontFamily=Outfit" width="100%" alt="Vinod Bankey Footer Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1120,50:0F294A,100:00D2FF&height=120&section=footer&text=Architecting%20Secure%2C%20Resilient%20and%20Cost-Governed%20Cloud%20Platforms&fontSize=18&fontColor=FFFFFF&fontAlignY=68&fontFamily=Outfit" width="100%" alt="Vinod Bankey Footer Banner" />
