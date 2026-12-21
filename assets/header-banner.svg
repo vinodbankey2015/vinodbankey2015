@@ -1,0 +1,28 @@
+<svg width="1200" height="220" viewBox="0 0 1200 220" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0A1120"/>
+      <stop offset="55%" stop-color="#0F294A"/>
+      <stop offset="100%" stop-color="#00D2FF"/>
+    </linearGradient>
+    <style>
+      .title { font-family: 'Segoe UI', Outfit, Arial, sans-serif; font-size: 52px; font-weight: 700; fill: #FFFFFF; }
+      .sub { font-family: 'Segoe UI', Outfit, Arial, sans-serif; font-size: 20px; font-weight: 500; fill: #E2E8F0; }
+    </style>
+  </defs>
+  <rect width="1200" height="220" fill="#0A1120" rx="8"/>
+  <path fill="url(#bgGrad)" opacity="0.85">
+    <animate attributeName="d" dur="14s" repeatCount="indefinite"
+      values="M0,0 L1200,0 L1200,155 Q900,205 600,165 T0,180 Z;
+              M0,0 L1200,0 L1200,175 Q900,140 600,185 T0,155 Z;
+              M0,0 L1200,0 L1200,155 Q900,205 600,165 T0,180 Z"/>
+  </path>
+  <path fill="url(#bgGrad)" opacity="0.45">
+    <animate attributeName="d" dur="18s" repeatCount="indefinite"
+      values="M0,0 L1200,0 L1200,175 Q900,135 600,175 T0,150 Z;
+              M0,0 L1200,0 L1200,150 Q900,200 600,150 T0,185 Z;
+              M0,0 L1200,0 L1200,175 Q900,135 600,175 T0,150 Z"/>
+  </path>
+  <text x="50%" y="44%" text-anchor="middle" dominant-baseline="middle" class="title">Vinod Bankey</text>
+  <text x="50%" y="68%" text-anchor="middle" dominant-baseline="middle" class="sub">DevOps Lead  |  Senior DevSecOps Engineer  •  Cloud Solutions Architect</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg width="1200" height="120" viewBox="0 0 1200 120" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="footGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0A1120"/>
+      <stop offset="55%" stop-color="#0F294A"/>
+      <stop offset="100%" stop-color="#00D2FF"/>
+    </linearGradient>
+    <style>
+      .foot { font-family: 'Segoe UI', Outfit, Arial, sans-serif; font-size: 19px; font-weight: 600; fill: #FFFFFF; }
+    </style>
+  </defs>
+  <rect width="1200" height="120" fill="#0A1120" rx="8"/>
+  <path fill="url(#footGrad)" opacity="0.85" d="M0,120 L1200,120 L1200,35 Q900,5 600,35 T0,25 Z"/>
+  <text x="50%" y="64%" text-anchor="middle" dominant-baseline="middle" class="foot">Architecting Secure, Resilient &amp; Cost-Governed Cloud Platforms</text>
+</svg>

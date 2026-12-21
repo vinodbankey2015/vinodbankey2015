@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Waving Gradient Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1120,50:0F294A,100:00D2FF&height=210&section=header&text=Vinod%20Bankey&fontSize=56&fontColor=FFFFFF&fontAlignY=38&desc=DevOps%20Lead%20%7C%20Senior%20DevSecOps%20Engineer%20%E2%80%A2%20Cloud%20Solutions%20Architect&descSize=18&descAlignY=62&fontFamily=Outfit&animation=twinkling" width="100%" alt="Vinod Bankey Header Banner" />
+<img src="./assets/header-banner.svg" width="100%" alt="Vinod Bankey Header Banner" />
 
 <!-- Dual Animated Typing SVGs -->
 <a href="https://github.com/vinodbankey2015">
@@ -45,7 +45,7 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A1120,50:00D2FF,100:A78BFA&height=3&section=header" width="100%" alt="divider" />
+<img src="./assets/divider.svg" width="100%" alt="divider" />
 
 ## 🚀 Featured Enterprise Repositories & Architecture Projects
 
@@ -114,7 +114,7 @@
 | 8 | [enterprise-devsecops-framework](https://github.com/vinodbankey2015/enterprise-devsecops-framework) | DevSecOps CI/CD | Azure DevOps YAML, GitHub Actions, SonarQube, Trivy, Checkov |
 | 9 | [enterprise-cloud-platform-engineering](https://github.com/vinodbankey2015/enterprise-cloud-platform-engineering) | Cloud Landing Zone | Hub-Spoke topology, Terraform &amp; Bicep modules, multi-env IaC |
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A1120,50:00D2FF,100:A78BFA&height=3&section=header" width="100%" alt="divider" />
+<img src="./assets/divider.svg" width="100%" alt="divider" />
 
 ## 🏛️ Executive Summary & Architectural Pillars
 
@@ -141,7 +141,7 @@
   </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A1120,50:00D2FF,100:A78BFA&height=3&section=header" width="100%" alt="divider" />
+<img src="./assets/divider.svg" width="100%" alt="divider" />
 
 ## 📐 Deep-Dive Architecture Domains
 
@@ -270,7 +270,7 @@ sequenceDiagram
 - **Automation:** Python &amp; PowerShell scripts detecting unattached disks, idle VMs, oversized SKUs, and orphaned public IPs.
 - **Proactive Controls:** Automated budget thresholds, anomaly alerts, and Reserved Instance / Savings Plan utilization reviews.
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A1120,50:00D2FF,100:A78BFA&height=3&section=header" width="100%" alt="divider" />
+<img src="./assets/divider.svg" width="100%" alt="divider" />
 
 ## 🛠️ Enterprise Toolchain
 
@@ -282,7 +282,7 @@ sequenceDiagram
 | **DevSecOps &amp; Scanners** | ![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat-square&logo=azuredevops&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqube&logoColor=white) ![Trivy](https://img.shields.io/badge/Trivy-1904DA?style=flat-square&logo=aquasecurity&logoColor=white) ![Checkov](https://img.shields.io/badge/Checkov-1E293B?style=flat-square&logo=bridgecrew&logoColor=white) |
 | **Observability &amp; SRE** | ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white) ![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-000000?style=flat-square&logo=opentelemetry&logoColor=white) |
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A1120,50:00D2FF,100:A78BFA&height=3&section=header" width="100%" alt="divider" />
+<img src="./assets/divider.svg" width="100%" alt="divider" />
 
 ## 📊 Live GitHub Analytics
 
@@ -295,11 +295,7 @@ sequenceDiagram
 
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vinodbankey2015&layout=compact&theme=tokyonight&bg_color=0A1120&border_color=1E293B&title_color=00D2FF&text_color=E2E8F0" height="165" alt="Top Languages" />
 
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=vinodbankey2015&theme=tokyo-night&bg_color=0A1120&color=00D2FF&line=A78BFA&point=FFFFFF&area=true&hide_border=true" width="95%" alt="Contribution Graph" />
-
 </div>
 
 <!-- Waving Footer Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1120,50:0F294A,100:00D2FF&height=120&section=footer&text=Architecting%20Secure%2C%20Resilient%20and%20Cost-Governed%20Cloud%20Platforms&fontSize=18&fontColor=FFFFFF&fontAlignY=68&fontFamily=Outfit" width="100%" alt="Vinod Bankey Footer Banner" />
+<img src="./assets/footer-banner.svg" width="100%" alt="Vinod Bankey Footer Banner" />
